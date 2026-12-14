@@ -5,7 +5,7 @@
 
 <p align="center">Software Engineer with a background in music performance and production</p>
 
-- 🏁    I’m a Software Engineer at Two Circles
+- 🏁    I’m a Software Engineer at Omaze
 - 📫    How to reach me: daniel.michael.laurie@gmail.com
 
 
